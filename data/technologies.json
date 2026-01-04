@@ -1,0 +1,242 @@
+[
+    {
+        "name": "JavaScript",
+        "category": "programming",
+        "description": "A versatile programming language that powers interactive web pages and modern web applications. Essential for front-end development and increasingly popular for back-end with Node.js.",
+        "links": [
+            {
+                "label": "MDN Docs",
+                "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://www.javascript.com/"
+            }
+        ]
+    },
+    {
+        "name": "Python",
+        "category": "programming",
+        "description": "A high-level, interpreted programming language known for its simplicity and readability. Widely used in data science, machine learning, web development, and automation.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://docs.python.org/"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://www.python.org/"
+            }
+        ]
+    },
+    {
+        "name": "React",
+        "category": "web",
+        "description": "A popular JavaScript library for building user interfaces, developed by Meta. Uses a component-based architecture and virtual DOM for efficient rendering.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://react.dev/"
+            },
+            {
+                "label": "GitHub",
+                "url": "https://github.com/facebook/react"
+            }
+        ]
+    },
+    {
+        "name": "HTML",
+        "category": "web",
+        "description": "HyperText Markup Language is the standard markup language for creating web pages. It provides the structure and content of websites.",
+        "links": [
+            {
+                "label": "MDN Docs",
+                "url": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+            },
+            {
+                "label": "W3C Spec",
+                "url": "https://www.w3.org/html/"
+            }
+        ]
+    },
+    {
+        "name": "CSS",
+        "category": "web",
+        "description": "Cascading Style Sheets is used to style and layout web pages. It controls the visual presentation including colors, fonts, and spacing.",
+        "links": [
+            {
+                "label": "MDN Docs",
+                "url": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+            },
+            {
+                "label": "CSS Tricks",
+                "url": "https://css-tricks.com/"
+            }
+        ]
+    },
+    {
+        "name": "Node.js",
+        "category": "programming",
+        "description": "A JavaScript runtime built on Chrome's V8 engine. Enables JavaScript to run on servers and build scalable network applications.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://nodejs.org/docs/"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://nodejs.org/"
+            }
+        ]
+    },
+    {
+        "name": "PostgreSQL",
+        "category": "database",
+        "description": "A powerful, open-source object-relational database system. Known for reliability, feature robustness, and SQL compliance.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://www.postgresql.org/docs/"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://www.postgresql.org/"
+            }
+        ]
+    },
+    {
+        "name": "MongoDB",
+        "category": "database",
+        "description": "A popular NoSQL document database that stores data in flexible, JSON-like documents. Ideal for applications requiring flexible schemas.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://docs.mongodb.com/"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://www.mongodb.com/"
+            }
+        ]
+    },
+    {
+        "name": "Git",
+        "category": "tools",
+        "description": "A distributed version control system for tracking changes in source code. Essential tool for modern software development and collaboration.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://git-scm.com/doc"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://git-scm.com/"
+            }
+        ]
+    },
+    {
+        "name": "Docker",
+        "category": "tools",
+        "description": "A platform for developing, shipping, and running applications in containers. Ensures consistency across different environments.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://docs.docker.com/"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://www.docker.com/"
+            }
+        ]
+    },
+    {
+        "name": "TypeScript",
+        "category": "programming",
+        "description": "A strongly typed superset of JavaScript that compiles to plain JavaScript. Adds optional static typing and advanced features for large-scale applications.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://www.typescriptlang.org/docs/"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://www.typescriptlang.org/"
+            }
+        ]
+    },
+    {
+        "name": "Vue.js",
+        "category": "web",
+        "description": "A progressive JavaScript framework for building user interfaces. Known for its gentle learning curve and flexible architecture.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://vuejs.org/guide/"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://vuejs.org/"
+            }
+        ]
+    },
+    {
+        "name": "MySQL",
+        "category": "database",
+        "description": "An open-source relational database management system. One of the most popular databases for web applications.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://dev.mysql.com/doc/"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://www.mysql.com/"
+            }
+        ]
+    },
+    {
+        "name": "VS Code",
+        "category": "tools",
+        "description": "Visual Studio Code is a lightweight but powerful source code editor. Features include debugging, Git integration, and extensive extensions.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://code.visualstudio.com/docs"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://code.visualstudio.com/"
+            }
+        ]
+    },
+    {
+        "name": "Redis",
+        "category": "database",
+        "description": "An in-memory data structure store used as a database, cache, and message broker. Known for exceptional performance and versatility.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://redis.io/docs/"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://redis.io/"
+            }
+        ]
+    },
+    {
+        "name": "Webpack",
+        "category": "tools",
+        "description": "A static module bundler for modern JavaScript applications. Bundles JavaScript files and assets for browser use.",
+        "links": [
+            {
+                "label": "Documentation",
+                "url": "https://webpack.js.org/concepts/"
+            },
+            {
+                "label": "Official Site",
+                "url": "https://webpack.js.org/"
+            }
+        ]
+    }
+]
